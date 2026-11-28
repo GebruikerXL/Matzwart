@@ -13596,5 +13596,18 @@
     "start_date_local": "2026-11-27T08:49:35Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 48242.2,
+    "elevation_gain": 276.0,
+    "id": "21151471479",
+    "moving_time": 6299.0,
+    "name": "28 november",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-28T09:17:35Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
