@@ -13622,5 +13622,31 @@
     "start_date_local": "2026-11-29T10:34:36Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 7020.7,
+    "elevation_gain": 33.0,
+    "id": "21187216794",
+    "moving_time": 2706.0,
+    "name": "1 december",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-01T11:14:10Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 100603.0,
+    "elevation_gain": 0.0,
+    "id": "21201369271",
+    "moving_time": 12510.0,
+    "name": "3 december",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-02T09:23:17Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
