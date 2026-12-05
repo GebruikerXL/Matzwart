@@ -13661,5 +13661,18 @@
     "start_date_local": "2026-12-04T13:25:58Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 30483.2,
+    "elevation_gain": 0.0,
+    "id": "21240852241",
+    "moving_time": 3293.0,
+    "name": "5 december",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-05T18:00:02Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
