@@ -7391,6 +7391,13 @@
       "subtype": "VirtualRide",
       "type": "VirtualRide",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 15,
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16671,6 +16678,15 @@
           "distance": 15611.7,
           "elevation_gain": 0.0,
           "moving_time": 1838.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21320925534"
+          ],
+          "count": 1,
+          "distance": 20348.6,
+          "elevation_gain": 0.0,
+          "moving_time": 2294.0
         }
       },
       "Walk": {
@@ -16797,7 +16813,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:21:58.589644+00:00",
+  "generated_at": "2026-12-13T05:48:14.403573+00:00",
   "other_bucket": "OtherSports",
   "repo": "GebruikerXL/Matzwart",
   "source": "strava",
