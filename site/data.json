@@ -7433,6 +7433,13 @@
       "subtype": "Ride",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 12,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -15625,6 +15632,15 @@
           "distance": 39668.9,
           "elevation_gain": 75.0,
           "moving_time": 4773.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21388511497"
+          ],
+          "count": 1,
+          "distance": 58810.1,
+          "elevation_gain": 140.0,
+          "moving_time": 7374.0
         }
       },
       "Rowing": {
@@ -16893,7 +16909,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:30:13.725344+00:00",
+  "generated_at": "2026-12-18T19:28:19.736419+00:00",
   "other_bucket": "OtherSports",
   "repo": "GebruikerXL/Matzwart",
   "source": "strava",
