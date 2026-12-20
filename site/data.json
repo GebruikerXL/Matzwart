@@ -7440,6 +7440,20 @@
       "subtype": "Ride",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 20,
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 10,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16491,6 +16505,15 @@
           "distance": 6681.1,
           "elevation_gain": 17.0,
           "moving_time": 2425.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21407273858"
+          ],
+          "count": 1,
+          "distance": 7162.5,
+          "elevation_gain": 19.0,
+          "moving_time": 2411.0
         }
       },
       "Swim": {
@@ -16783,6 +16806,15 @@
           "distance": 61038.7,
           "elevation_gain": 0.0,
           "moving_time": 7063.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21402453628"
+          ],
+          "count": 1,
+          "distance": 20335.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2573.0
         }
       },
       "Walk": {
@@ -16909,7 +16941,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T18:59:33.791289+00:00",
+  "generated_at": "2026-12-20T19:00:20.348732+00:00",
   "other_bucket": "OtherSports",
   "repo": "GebruikerXL/Matzwart",
   "source": "strava",
